@@ -1,0 +1,173 @@
+/* Keep your global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Added to ensure padding doesn't break width */
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("imge.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* Keeps background steady while scrolling */
+    min-height: 100dvh;
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+pre {
+    color: rgba(255, 0, 0, 0.694);
+    font-style: italic;
+}
+
+/* Navigation - Flex Wrap allows items to drop to next line if needed */
+nav {
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav li {
+    margin-left: 20px;
+    /* Reduced margin for better fit */
+}
+
+nav a {
+    color: white;
+    padding: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ff0000bc;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+    /* Increased padding for breathing room */
+    font-size: 19px;
+}
+
+/* Table - Added overflow-x handling */
+.table-container {
+    overflow-x: auto;
+    /* Wrap your table in a div with this class in HTML */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th,
+td {
+    border: #ff0000db 5px double;
+    padding: 10px;
+    text-align: center;
+    color: #0000ffab;
+}
+
+th {
+    background: rgb(255, 0, 0);
+    color: white;
+}
+
+table tr:hover {
+    background: #000000;
+}
+
+/* Form Elements - Changed width to be more flexible */
+form {
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    /* Limits size on desktop */
+    padding: 10px;
+    margin: 10px 0;
+    background-color: rgb(246, 246, 222);
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: rgb(47, 0, 255);
+    color: beige;
+    border: none;
+    cursor: pointer;
+    width: auto;
+}
+
+button:hover {
+    background: #ff2a00;
+}
+
+footer>p {
+    text-align: center;
+    background: rgb(245, 0, 0);
+    padding: 15px;
+    color: white;
+    margin-top: 100px;
+    font-style: italic;
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Mobile Devices (Phones) */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        /* Stack logo and links */
+        gap: 15px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav li {
+        margin: 0 10px;
+        /* Space out links horizontally on mobile */
+    }
+
+    main {
+        font-size: 16px;
+        /* Slightly smaller text for small screens */
+    }
+
+    table {
+        font-size: 14px;
+        /* Make table text smaller to fit */
+    }
+
+    th,
+    td {
+        padding: 5px;
+        border-width: 2px;
+        /* Thinner borders for small screens */
+    }
+}
